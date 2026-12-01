@@ -1,0 +1,12 @@
+{
+  "name": "hiring-machine",
+  "displayName": "5-agent hiring machine",
+  "version": "1.0.0",
+  "description": "5 AI agents that run the hiring loop through the hosted ColdIQ MCP. Sign in with your ColdIQ account on first connect; no API key needed.",
+  "author": { "name": "ColdIQ" },
+  "homepage": "https://coldiq.com",
+  "license": "MIT",
+  "category": "productivity",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "hiring-machine",
+  "version": "1.0.0",
+  "description": "5 AI agents that run the hiring loop: brief, sourcing, screening, outreach and interviews. Data through the hosted ColdIQ MCP (https://mcp.coldiq.com/mcp). Sign in with your ColdIQ account on first connect; no API key needed.",
+  "author": { "name": "ColdIQ", "url": "https://coldiq.com" },
+  "homepage": "https://coldiq.com",
+  "license": "MIT",
+  "keywords": ["recruiting", "hiring", "sourcing", "talent", "coldiq", "coldiq mcp"]
+}
