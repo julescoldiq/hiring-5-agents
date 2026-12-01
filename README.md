@@ -47,7 +47,7 @@ For agents 1, 2 and 4, connect Slack, Apollo and lemlist once in the ColdIQ dash
 
 ### 2. Load the agents
 
-- **Grok Bot**: create one Bot per agent and paste its `SKILL.md` as the Bot instructions. Start with 02 and 03: they work with the ColdIQ MCP alone.
+- **Grok Bot**: create one Bot per agent and paste its `SKILL.md` as your first message to it, asking it to remember it. Start with 02 and 03: they work with the ColdIQ MCP alone.
 - **Grok Build**: `grok plugin install https://github.com/julescoldiq/hiring-5-agents`. The plugin bundles the 5 skills and the ColdIQ MCP. Then open `/mcps`, select `coldiq`, press `i` to sign in.
 - **Claude Code**: `./install.sh claude` copies the 5 skills to `~/.claude/skills/`. Then: `/02-talent-sourcer founding engineer, Paris, has shipped a B2B product from zero`.
 - **Cursor**: `./install.sh cursor` writes them to `.cursor/rules/` of the current project.
@@ -60,14 +60,14 @@ All official, all optional: an agent without one of them returns a draft to past
 
 | Tool | Used by | MCP |
 |---|---|---|
-| Claap | 01 Brief Taker | `https://api.claap.io/mcp` (paid Claap plan) |
+| Claap | 01 Brief Taker | `https://api.claap.io/mcp` |
 | Google Docs, Gmail, Google Sheets | 01, 04, 05 | The Google connectors of your AI app |
 | Twenty | 04 Outreach Writer | `https://<your-workspace>.twenty.com/mcp` ([docs](https://docs.twenty.com/user-guide/ai/capabilities/mcp)) |
 | Calendly | 05 Hiring Coordinator | `https://mcp.calendly.com` |
-| Ashby | 05 Hiring Coordinator | `https://mcp.ashbyhq.com/mcp/v1` (an Ashby admin turns it on first) |
-| Docusign | 05 Hiring Coordinator | `https://mcp.docusign.com/mcp` |
+| Ashby | 05 Hiring Coordinator | `https://mcp.ashbyhq.com/mcp/v1` (an Ashby admin turns it on first; Elevated Access users connect) |
+| Docusign | 05 Hiring Coordinator | `https://mcp.docusign.com/mcp` (in Claude or ChatGPT, use the official Docusign connector; Claude Code and Cursor need your own Docusign Integration Key, allow-listed by Docusign) |
 
-`install/all-mcps.json` holds the ColdIQ, Claap, Calendly, Ashby and Docusign servers in one block for Claude Code or Cursor.
+`install/all-mcps.json` holds the ColdIQ, Claap, Calendly and Ashby servers in one block for Claude Code or Cursor.
 
 ## Always up to date
 
