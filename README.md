@@ -3,7 +3,7 @@
 5 AI agents that run the whole hiring loop: brief, sourcing, screening, outreach and interviews.
 One agent per job, and each one owns its job from start to finish.
 
-All 5 run on the [ColdIQ MCP](https://coldiq.com). One ColdIQ account reaches ColdIQ's people data, LinkedIn, Exa, Parallel, X, YouTube and FullEnrich. No 7 subscriptions, no 7 API keys, and no LinkedIn account to risk. Your lemlist, Slack and Apollo connect once to ColdIQ, and the agents reach them through the same MCP. Your other tools (Claap, Google Docs, Gmail, Google Sheets, Twenty, Calendly, Ashby, Docusign) plug in through their official MCPs or connectors.
+All 5 run on the [ColdIQ MCP](https://coldiq.com). One ColdIQ account reaches ColdIQ's people data, LinkedIn, Exa, Parallel, X, YouTube and FullEnrich. No 7 subscriptions, no 7 API keys, and no LinkedIn account to risk. Your Instantly, Slack and Apollo connect once to ColdIQ, and the agents reach them through the same MCP. Your other tools (Claap, Google Docs, Gmail, Google Sheets, Twenty, Calendly, Ashby, Docusign) plug in through their official MCPs or connectors.
 
 Works in Grok Bot, Grok Build, Claude Code, Cursor, Codex, ChatGPT and Claude.
 
@@ -14,7 +14,7 @@ Works in Grok Bot, Grok Build, Claude Code, Cursor, Codex, ChatGPT and Claude.
 | 1 | [Brief Taker](skills/01-brief-taker/SKILL.md) | Turns the intake call with your hiring manager into a scorecard: who you'd hire, who you wouldn't, and why. | Slack | Claap, Google Docs |
 | 2 | [Talent Sourcer](skills/02-talent-sourcer/SKILL.md) | Finds the people who match the scorecard, including the ones with the "wrong" job title. | ColdIQ people data, LinkedIn, Exa, Apollo (your key) | none |
 | 3 | [Profile Reader](skills/03-profile-reader/SKILL.md) | Reads each career role by role, then checks the work they show online: their code, their posts, their talks. | LinkedIn, Parallel (GitHub and the web), X, YouTube | none |
-| 4 | [Outreach Writer](skills/04-outreach-writer/SKILL.md) | Finds their contact details, writes a first message that quotes their own work, and logs every reply. | Email finding, FullEnrich, lemlist | Gmail, Twenty |
+| 4 | [Outreach Writer](skills/04-outreach-writer/SKILL.md) | Finds their contact details, writes a first message that quotes their own work, and logs every reply. | Email finding, FullEnrich, Instantly | Gmail, Twenty |
 | 5 | [Hiring Coordinator](skills/05-hiring-coordinator/SKILL.md) | Ranks the shortlist, books the interviews, keeps your ATS clean and sends the offer when you say yes. | none | Google Sheets, Calendly, Ashby, Docusign |
 
 Agents 2 and 3 need nothing but the ColdIQ MCP.
@@ -43,7 +43,7 @@ It signs in with your ColdIQ account (OAuth). There is no API key to paste and n
 - **Codex**: add the block of `install/codex-config.toml` to `~/.codex/config.toml`.
 - **ChatGPT / Claude (web and mobile)**: Settings > Connectors > Add custom connector, URL `https://mcp.coldiq.com/mcp`.
 
-For agents 1, 2 and 4, connect Slack, Apollo and lemlist once in the ColdIQ dashboard: the agents then reach them through the same MCP.
+For agents 1, 2 and 4, connect Slack, Apollo and Instantly once in the ColdIQ dashboard: the agents then reach them through the same MCP.
 
 ### 2. Load the agents
 
